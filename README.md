@@ -1,16 +1,39 @@
-## Hi there 👋
+# Hi, I'm rwbascom 👋
 
-<!--
-**rwbascom/rwbascom** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my GitHub profile!
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm exploring new technologies, developing my technical skills, and
+building projects that solve real-world problems through hands-on
+projects, experimentation, and continuous learning.
+
+My goal is to understand how technologies work and apply that knowledge
+to practical, everyday, problems.
+
+## Current Areas of Focus
+
+- Artificial Intelligence and AI-assisted workflows
+- Automation and process improvement
+- Technical documentation and knowledge management
+- Programming and software development
+- Git, GitHub, and version control
+
+## What I am Working Toward
+
+- Building useful tools that solve real problems
+- Developing strong software development fundamentals
+- Creating clear, accessible, technical documentation
+- Exploring new technologies through practical projects
+
+## Learning Philosophy
+
+Learn by building. Document the process. Improvement through iteration.
+
+## Projects
+
+Coming soon!
+
+## Connect With Me
+
+Feel free to explore my repositories and follow my progress.
